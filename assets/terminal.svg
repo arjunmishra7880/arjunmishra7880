@@ -236,7 +236,7 @@
   <g class="mono">
     <text x="386" y="236" class="key">. Core.Lang:</text>
     <line x1="482" y1="232" x2="522" y2="232" class="leader" />
-    <text x="530" y="236" class="val">HTML5, CSS3, JavaScript (ES6+)</text>
+    <text x="530" y="236" class="val">Java, Python, HTML5, CSS3, JavaScript (ES6+)</text>
 
     <text x="386" y="256" class="key">. Core.UI:</text>
     <line x1="468" y1="252" x2="522" y2="252" class="leader" />
