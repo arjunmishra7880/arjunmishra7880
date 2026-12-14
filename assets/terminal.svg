@@ -278,7 +278,7 @@
   <line x1="386" y1="449" x2="878" y2="449" stroke="url(#dividerGrad)" stroke-width="1" />
 
   <rect x="386" y="458" width="7" height="14" fill="#22d3ee" class="cursor-blink" />
-  <text x="400" y="470" class="mono" font-size="11.5" fill="#94a3b8"><!-- TELEMETRY_START -->Live GitHub stats, roadmap &amp; badges synced below ↓<!-- TELEMETRY_END --></text>
+  <text x="400" y="470" class="mono" font-size="11.5" fill="#94a3b8"><!-- TELEMETRY_START -->Repos: 7  |  Stars: 3  |  Followers: 2  |  Synced live ↓<!-- TELEMETRY_END --></text>
 
   <!-- Subtle CRT Scanline Overlay -->
   <rect x="10" y="10" width="900" height="490" rx="12" fill="url(#crtLines)" pointer-events="none" />
